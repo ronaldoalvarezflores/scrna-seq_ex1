@@ -1,0 +1,65 @@
+Confusion Matrix and Statistics
+
+                   Reference
+Prediction          Naive CD4 T Memory CD4 T CD14+ Monocytes B cells CD8 T NK cells FCGR3A+ Monocytes
+  Naive CD4 T               201            0               9       0     3        0                 0
+  Memory CD4 T                0          143               0       0     0        2                 0
+  CD14+ Monocytes             2            0             130       0     1        0                 0
+  B cells                     0            0               0     103     0        0                 0
+  CD8 T                       2            0               3       0    82        0                 2
+  NK cells                    0            1               0       0     0       46                 0
+  FCGR3A+ Monocytes           0            0               0       0     1        0                44
+  Dendritic cells             0            0               0       0     0        0                 0
+  Platelets                   0            0               0       0     0        0                 0
+                   Reference
+Prediction          Dendritic cells Platelets
+  Naive CD4 T                     1         0
+  Memory CD4 T                    1         0
+  CD14+ Monocytes                 0         0
+  B cells                         0         0
+  CD8 T                           0         0
+  NK cells                        0         0
+  FCGR3A+ Monocytes               0         0
+  Dendritic cells                 7         0
+  Platelets                       0         3
+
+Overall Statistics
+                                         
+               Accuracy : 0.9644         
+                 95% CI : (0.949, 0.9762)
+    No Information Rate : 0.2605         
+    P-Value [Acc > NIR] : < 2.2e-16      
+                                         
+                  Kappa : 0.957          
+                                         
+ Mcnemar's Test P-Value : NA             
+
+Statistics by Class:
+
+                     Class: Naive CD4 T Class: Memory CD4 T Class: CD14+ Monocytes Class: B cells
+Sensitivity                      0.9805              0.9931                 0.9155         1.0000
+Specificity                      0.9777              0.9953                 0.9953         1.0000
+Pos Pred Value                   0.9393              0.9795                 0.9774         1.0000
+Neg Pred Value                   0.9930              0.9984                 0.9817         1.0000
+Prevalence                       0.2605              0.1830                 0.1804         0.1309
+Detection Rate                   0.2554              0.1817                 0.1652         0.1309
+Detection Prevalence             0.2719              0.1855                 0.1690         0.1309
+Balanced Accuracy                0.9791              0.9942                 0.9554         1.0000
+                     Class: CD8 T Class: NK cells Class: FCGR3A+ Monocytes Class: Dendritic cells
+Sensitivity                0.9425         0.95833                  0.95652               0.777778
+Specificity                0.9900         0.99865                  0.99865               1.000000
+Pos Pred Value             0.9213         0.97872                  0.97778               1.000000
+Neg Pred Value             0.9928         0.99730                  0.99730               0.997436
+Prevalence                 0.1105         0.06099                  0.05845               0.011436
+Detection Rate             0.1042         0.05845                  0.05591               0.008895
+Detection Prevalence       0.1131         0.05972                  0.05718               0.008895
+Balanced Accuracy          0.9663         0.97849                  0.97759               0.888889
+                     Class: Platelets
+Sensitivity                  1.000000
+Specificity                  1.000000
+Pos Pred Value               1.000000
+Neg Pred Value               1.000000
+Prevalence                   0.003812
+Detection Rate               0.003812
+Detection Prevalence         0.003812
+Balanced Accuracy            1.000000

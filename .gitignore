@@ -1,0 +1,9 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Data objects that can be regenerated
+data/raw/
+data/processed/
